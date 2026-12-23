@@ -1,0 +1,19 @@
+/*----------  custom login  ----------*/
+.login h1 a {
+  background-image: none, url("../img/login_logo.svg");
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  outline: 0 none;
+  width: 300px;
+  /*display: block;
+ font-size: 20px;
+ height: 84px;
+ line-height: 1.3em;
+ margin: 0 auto 25px;
+ outline: 0 none;
+ padding: 0;
+ text-indent: -9999px;
+ width: 84px;*/
+}
+/*# sourceMappingURL=custom-login.css.map */

@@ -1,0 +1,711 @@
+@charset "utf-8";
+
+/**************************************
+ * CSS BasicStyle forHTML5 v3.0
+**************************************/
+
+a {
+	transition-duration: 0.3s;
+}
+
+/******************************
+ All Area base
+******************************/
+html {
+	height: 100%;
+}
+
+body {
+	position: relative;
+	width: 100%;
+	height: 100%;
+	font-family: "PT Sans", Helvetica, Arial, "YuGothic", "游ゴシック", "Hiragino Kaku Gothic ProN", "メイリオ", Meiryo, Verdana, sans-serif;
+	word-wrap: break-word;
+	letter-spacing: 0.05em;
+	text-align: left;
+	font-size: 16px;
+	font-size: 1.6rem;
+	font-weight: 400;
+	color: #333;
+	background-color: #fff;
+}
+
+
+/* fonts*/
+.gothic {
+	font-family: YuGothic, "游ゴシック", "Hiragino Kaku Gothic ProN", "メイリオ", Meiryo, Verdana, sans-serif;
+}
+
+.serif {
+	font-family: 'Yu Mincho', '游明朝', '游明朝体', 'YuMincho', 'ヒラギノ明朝 Pro W3', 'Hiragino Mincho Pro', 'HiraMinProN-W3', 'HGS明朝E', 'ＭＳ Ｐ明朝', 'MS PMincho', serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-weight: normal;
+}
+
+p {
+	line-height: 1.6;
+	letter-spacing: 1px;
+}
+
+/* link */
+a:link,
+a:visited {
+	text-decoration: none;
+}
+
+a:hover,
+a:active {
+	text-decoration: none;
+	opacity: 0.7;
+}
+
+.PC {
+	display: block;
+}
+
+.SP {
+	display: none;
+}
+
+/* ---SP--- */
+@media screen and (max-width: 768px) {
+	.PC {
+		display: none;
+	}
+
+	.SP {
+		display: block;
+	}
+}
+
+/* ---/SP--- */
+
+
+body {
+	min-width: 1200px;
+}
+
+.inr {
+	width: 1200px;
+	margin: 0 auto;
+}
+
+.main_contents {
+	padding-top: 80px;
+	padding-bottom: 100px;
+}
+
+/* ---SP--- */
+@media screen and (max-width: 768px) {
+	body {
+		min-width: 100%;
+	}
+
+	.inr {
+		width: 93vw;
+		margin: 0 auto;
+	}
+
+	.main_contents {
+		padding-top: 80px;
+		padding-bottom: 100px;
+	}
+
+	.fixed {
+		position: fixed;
+		width: 100%;
+		height: 100%;
+	}
+
+}
+
+/* ---/SP--- */
+
+/*font-family: 'Inknut Antiqua', serif;*/
+/******************************
+ common  /   #RecruitTop
+******************************/
+/*cmn*/
+.txt-heading-01 {
+	margin-bottom: 30px
+}
+
+.ttl-en {
+	/*    display: block;*/
+	font-size: 60px;
+	font-size: 6.0rem;
+	font-family: 'Inknut Antiqua', serif;
+	margin-bottom: 30px;
+	color: #fff;
+}
+
+.ttl-ja {
+	font-size: 20px;
+	font-size: 2.0rem;
+	font-weight: bold;
+	color: #fff;
+}
+
+.cmn-link-btn-01 {
+	display: block;
+	font-size: 18px;
+	font-size: 1.8rem;
+	font-weight: bold;
+	width: 200px;
+	height: 50px;
+	margin: 0 auto;
+	padding: 15px 0;
+	border: solid 2px #388856;
+	color: #388856;
+	border-radius: 100px;
+	text-align: center;
+	line-height: 1.2;
+}
+
+/*
+.gotop{
+    position: absolute;
+    right: 0px;
+}
+*/
+
+
+/******************************
+ common  /   下層ページ
+******************************/
+/*cmn-contents-box*/
+.cmn-contents-box {
+	/*    width: 100%;*/
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 60px;
+}
+
+.cmn-text-box {
+	/*    width: 570px;*/
+	width: 583px;
+}
+
+.cmn-text-box-txt {
+	font-size: 14px;
+	font-size: 1.4rem;
+	margin-bottom: 20px;
+	letter-spacing: -0.1px
+}
+
+.cmn-text-box-heading {
+	font-size: 20px;
+	font-size: 2.0rem;
+	line-height: 1.8;
+	margin-bottom: 30px;
+	text-align: left;
+	font-weight: bold;
+	color: #ff9c23;
+}
+
+/*cmn-contents-box*/
+
+/*cmn-heading-01*/
+.cmn-heading-01 {
+	display: inline-block;
+	font-size: 42px;
+	font-size: 4.2rem;
+	font-weight: bold;
+	text-align: center;
+	padding-bottom: 15px;
+	position: relative;
+	border-bottom: 3px solid #ff9c23;
+}
+
+/*枠線つき吹き出し*/
+.cmn-heading-01:before {
+	content: "";
+	position: absolute;
+	bottom: -18px;
+	/*    left: 50%;*/
+	left: calc(50% - 15px);
+	margin-left: 2px;
+	border: 10px solid transparent;
+	border-top: 10px solid #fff;
+	z-index: 2;
+}
+
+.cmn-heading-01:after {
+	position: absolute;
+	border: 12px solid transparent;
+	border-top-color: #ff9c23;
+	border-bottom-width: 0;
+	bottom: -12px;
+	content: "";
+	left: calc(50% - 15px);
+	z-index: 1;
+}
+
+/*cmn-heading-01*/
+
+/*cmn-heading-02*/
+.cmn-heading-02 {
+	font-size: 32px;
+	font-size: 3.2rem;
+	font-weight: bold;
+	color: #ff9c23;
+	padding-bottom: 30px;
+	border-bottom: dashed 2px #e3e3e3;
+	text-align: center;
+}
+
+/*cmn-heading-02*/
+
+/* ---SP--- */
+@media screen and (max-width: 768px) {
+	.txt-heading-01 {
+		margin-bottom: 30px
+	}
+
+	.ttl-en {
+		font-size: 24px;
+		margin-bottom: 10px;
+	}
+
+	.ttl-ja {
+		font-size: 12px;
+	}
+
+	.cmn-link-btn-01 {
+		font-size: 14px;
+		width: 160px;
+		height: 40px;
+		line-height: 1.2;
+		padding: 12px 0;
+		display: inline-block;
+		border: solid 1px #388856;
+	}
+
+	.cmn-text-box-heading {
+		font-size: 18px;
+		font-size: 1.8rem;
+		line-height: 1.6;
+		margin-bottom: 15px;
+	}
+
+	.cmn-text-box-txt {
+		font-size: 12px;
+		font-size: 1.2rem;
+		margin-bottom: 10px;
+	}
+
+	.cmn-heading-01 {
+		font-size: 24px;
+		padding-bottom: 10px;
+	}
+
+	.cmn-heading-02 {
+		font-size: 22px;
+		padding-bottom: 10px;
+	}
+}
+
+/* ---/SP--- */
+/******************************
+ header
+******************************/
+header {
+	width: 100%;
+}
+
+header .top-logo {
+	width: 440px;
+	position: absolute;
+	top: 15px;
+	left: 10px;
+	z-index: 1200;
+}
+
+header .top-logo img {
+	width: 100%;
+}
+
+/* ---SP--- */
+@media screen and (max-width: 768px) {
+	header .top-logo {
+		width: 220px;
+		top: 0px;
+		left: 5px;
+	}
+}
+
+
+
+
+
+
+
+
+
+
+/******************************
+ footer
+******************************/
+footer {
+	position: relative;
+	text-align: left;
+	background: #fff;
+	border-top: solid 1px #E6E6E6;
+}
+
+footer .footer-logo {
+	width: 330px;
+	padding-top: 50px;
+	padding-right: 50px
+}
+
+footer .footer-logo img {
+	width: 330px;
+}
+
+footer .f_nav {
+	border-bottom: solid 1px #E6E6E6;
+	padding: 60px 0;
+}
+
+/* ---PC--- */
+@media screen and (min-width: 769px) {
+	footer .f_nav {
+		display: flex;
+	}
+}
+
+footer .f_nav nav {
+	width: 825px;
+	margin: 0 auto;
+	position: relative;
+}
+
+footer .f_nav nav::after {
+	content: "";
+	clear: both;
+	display: block;
+}
+
+footer .f_nav nav>ul {
+	float: left;
+	border-left: solid 1px #BFBFBF;
+	border-right: solid 1px #BFBFBF;
+	padding: 0 50px;
+	height: 160px;
+}
+
+footer .f_nav nav ul.link-btn-container.PC {}
+
+footer .f_nav nav>ul:first-child {
+	border-right: none;
+	margin-left: 0;
+}
+
+footer .f_nav nav>ul:nth-child(2) {
+	padding-right: 0;
+}
+
+footer .f_nav nav>ul:last-child {
+	border: none;
+	padding: 0;
+	margin: 0;
+	padding-top: 10px;
+}
+
+footer .f_nav li {
+	/*    font-weight: bold;*/
+	line-height: 1.6;
+	color: #388856;
+	margin-bottom: 10px;
+}
+
+footer .f_nav li span {
+	font-weight: bold;
+	color: #388856;
+}
+
+footer .f_nav li a {
+	color: #388856;
+}
+
+footer .f_nav nav>ul ul {
+	margin-top: 6px;
+}
+
+footer .f_nav li li {
+	position: relative;
+	font-weight: normal;
+	margin-left: 0;
+	margin-bottom: 5px;
+	color: #388856;
+}
+
+footer .f_nav li li a {
+	color: #388856;
+}
+
+footer .f_nav nav .interview_column {
+	width: 310px;
+	margin-right: -30px
+}
+
+footer .f_nav nav .interview_column::after {
+	content: "";
+	clear: both;
+	display: block;
+}
+
+footer .f_nav nav .interview_column li {
+	/*	float: left;
+	width: 110px;*/
+}
+
+/* ---PC--- */
+@media screen and (min-width: 769px) {
+
+	footer .f_nav nav .interview_column li:nth-child(2n + 1) {
+		margin-left: 0;
+	}
+
+	footer .f_nav li li {
+		margin-right: 10px;
+	}
+}
+
+/* ---PC--- */
+
+.link-btn-container {
+	position: absolute;
+	right: 0px;
+	top: 15px;
+}
+
+.link-btn-container .group-btn {
+	color: #000;
+	border-color: #000;
+}
+
+.gotop {
+	position: fixed;
+	right: 20px;
+	bottom: 70px;
+	z-index: 12;
+}
+
+.gotop a {
+	display: block;
+	width: 50px;
+}
+
+.gotop img {
+	width: 100%;
+}
+
+footer .copy {
+	width: 100%;
+	text-align: center;
+	background: #ff9c23;
+	color: #fff;
+	font-size: 12px;
+	font-size: 1.2rem;
+	padding: 5px 0;
+}
+
+/* ---SP--- */
+@media screen and (max-width: 768px) {
+	footer .f_nav {
+		width: 100%;
+		margin: 0 auto;
+		padding: 0;
+		border-bottom: none;
+		position: relative;
+		padding-bottom: 100px;
+	}
+
+	footer .footer-logo img {
+		width: 255px;
+		position: absolute;
+		bottom: 40px;
+		left: calc(50% - 128px);
+	}
+
+	footer .f_nav nav>ul {
+		float: none;
+		border-left: none;
+		border-right: none;
+		padding-left: 0;
+		margin-left: 0;
+		height: auto;
+		padding: 0;
+	}
+
+	footer .f_nav li {
+		margin-bottom: 0;
+		margin-right: 0;
+		padding-left: 5px;
+		position: relative;
+	}
+
+	footer .f_nav li::before {
+		content: "-";
+		display: block;
+		position: absolute;
+		top: 8px;
+		left: 3.5vw;
+	}
+
+	footer .f_nav li span,
+	footer .f_nav li a {
+		font-size: 13px;
+		display: block;
+		padding: 10px 10px 10px 20px;
+		border-bottom: solid 1px #BFBFBF;
+	}
+
+	footer .f_nav ul ul li:nth-child(odd) a {
+		border-right: solid 1px #BFBFBF;
+	}
+
+	footer .f_nav li span {
+		position: relative;
+		cursor: pointer;
+	}
+
+	footer .f_nav li span::before,
+	footer .f_nav li span::after {
+		display: block;
+		content: '';
+		background-color: #388856;
+		position: absolute;
+		z-index: 1;
+		width: 11px;
+		height: 1px;
+		top: 50%;
+		right: 14px;
+	}
+
+	footer .f_nav li span::before {
+		width: 1px;
+		height: 11px;
+		top: 50%;
+		right: 19px;
+		margin-top: -5px;
+	}
+
+	footer .f_nav li span.open::before {
+		display: none;
+	}
+
+	footer .f_nav nav>ul ul {
+		display: none;
+		background-color: #fafafa;
+		margin-top: 0;
+	}
+
+	footer .f_nav nav ul ul::after {
+		content: "";
+		clear: both;
+		display: block;
+	}
+
+	footer .f_nav nav .interview_column {
+		width: 100%;
+	}
+
+	footer .f_nav nav .interview_column li,
+	footer .f_nav nav ul ul li {
+		float: left;
+		width: 50%;
+		margin-left: 0;
+		margin-bottom: 0;
+	}
+
+	footer .f_nav li li::before {
+		left: 0;
+		top: 0.7em;
+		display: none;
+	}
+
+	footer .f_nav nav {
+		width: 100%;
+	}
+
+	.link-btn-container-sp {
+		width: 93vw;
+		margin: 0 auto;
+		padding: 40px 0;
+		justify-content: space-around;
+	}
+
+
+	.link-btn-container-sp a {
+		display: block;
+		width: 160px;
+		height: 40px;
+		letter-spacing: -0.2px;
+		margin: 0;
+		line-height: 1.4;
+		text-align: center;
+
+	}
+
+	.link-btn-container-sp .group-btn {
+		padding: 10px;
+		color: #000;
+		border-color: #000;
+		float: left;
+		margin-left: 7px
+	}
+
+	.link-btn-container-sp .corp-btn {
+		padding: 10px;
+		color: #388856;
+		float: right;
+		letter-spacing: -0.9px;
+		margin-right: 7px;
+
+	}
+
+	.gotop {
+		position: fixed;
+		right: 10px;
+		bottom: 70px;
+		z-index: 12;
+	}
+
+	.gotop a {
+		display: block;
+	}
+
+	.gotop img {
+		width: 100%;
+	}
+
+	footer .copy {
+		width: 100%;
+		text-align: center;
+		background: #ff9c23;
+		color: #fff;
+		clear: both;
+	}
+
+	footer .logo {
+		width: 100px;
+		float: none;
+		margin-right: 0;
+	}
+
+	.gotop a {
+		width: 40px;
+	}
+}
+
+/* ---/SP--- */
